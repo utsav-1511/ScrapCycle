@@ -1,0 +1,17 @@
+{
+  "name": "campus-loop-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "ISC",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "server": "npm start"
+  },
+  "dependencies": {
+    "express": "5.2.1",
+    "express-rate-limit": "8.5.2",
+    "mongodb": "6.21.0",
+    "nodemailer": "8.0.11"
+  }
+}
